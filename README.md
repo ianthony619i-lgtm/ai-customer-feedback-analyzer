@@ -1,5 +1,5 @@
 # AI-Powered Customer Feedback Analyzer
-CS 450 term project (Fall 2026). Sentiment, complaint category, priority and suggested action for product reviews.
+CS 450 project . Sentiment, complaint category, priority and suggested action for product reviews.
 
 **Team:** Anthony Diego, Tobias Decoster, Angel Davila, Yingrui Chen, Ron Chemla
 
