@@ -1,0 +1,14 @@
+{
+  "loaded": 100000,
+  "three_star": 5355,
+  "empty": 51,
+  "duplicates": 4542,
+  "kept": 90052,
+  "negative": 11158,
+  "positive": 78894,
+  "split_sizes": {
+    "train": 72697,
+    "test": 9793,
+    "val": 7562
+  }
+}
