@@ -21,7 +21,7 @@ Run from the repository root:
     python src/app.py            # demo
 
 ## Outputs
-Metrics are written to `results/` as JSON (macro-F1, per-class precision/recall, accuracy, confusion matrix).
+Metrics are written to `results/` as JSON.
 
 ## Notes
 Labels come from star ratings (1-2 negative, 4-5 positive, 3 excluded). Splits are by product. Seed 42.
